@@ -1,0 +1,4066 @@
+[
+  {
+    "id": "linear_algebra",
+    "name": "Linear Algebra (Matrices, Eigenvalues)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 147,
+    "marksTotal": 225,
+    "yearWiseCount": {
+      "2019": 25,
+      "2020": 2,
+      "2021": 17,
+      "2022": 18,
+      "2023": 27,
+      "2024": 17,
+      "2025": 25,
+      "2026": 16
+    },
+    "priority": "High",
+    "estimatedHours": 21,
+    "description": "Covers vector spaces, matrices, systems of linear equations, eigenvalues, and eigenvectors. Critical for solving state equations and network graphs.",
+    "gateInsight": "GATE ECE heavily tests eigenvalues, determinant properties, and system consistency.",
+    "status": "not_started"
+  },
+  {
+    "id": "calculus",
+    "name": "Calculus (Limits, Derivatives, Integrals, Maxima/Minima)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [],
+    "leadsTo": [
+      "differential_equations",
+      "complex_analysis",
+      "numerical_methods",
+      "transform_theory_math",
+      "laplace_transform"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 25,
+    "description": "Fundamental concepts of limits, continuity, differentiability, partial derivatives, double/triple integrals, and vector calculus.",
+    "gateInsight": "Commonly tests limits, multiple integration, and vector theorems (Green, Gauss, Stokes).",
+    "status": "not_started"
+  },
+  {
+    "id": "differential_equations",
+    "name": "Differential Equations (ODE, PDE)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [
+      "calculus"
+    ],
+    "leadsTo": [
+      "state_space"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "First-order and higher-order linear ordinary differential equations (ODE) and partial differential equations (PDE). Critical for transient circuits.",
+    "gateInsight": "Expect questions on Euler-Cauchy equations and integration factors.",
+    "status": "not_started"
+  },
+  {
+    "id": "complex_analysis",
+    "name": "Complex Analysis (Cauchy Integral, Residues)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [
+      "calculus"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Analytic functions, Cauchy's integral theorem, Taylor and Laurent series, and contour integration using residues.",
+    "gateInsight": "Residue calculations over closed circles are highly tested.",
+    "status": "not_started"
+  },
+  {
+    "id": "probability_statistics",
+    "name": "Probability & Statistics (Random Variables, Distributions)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 1,
+    "marksTotal": 1,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 22,
+    "description": "Probability axioms, conditional probability, Bayes theorem, random variables, cumulative distribution functions, mean, variance, and standard distributions.",
+    "gateInsight": "Gaussian distributions, joint probability density functions, and conditional variance.",
+    "status": "not_started"
+  },
+  {
+    "id": "numerical_methods",
+    "name": "Numerical Methods (Interpolation, Newton-Raphson)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [
+      "calculus"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Numerical root-finding algorithms (e.g. Newton-Raphson) and numerical integration techniques (Trapezoidal and Simpson rules).",
+    "gateInsight": "Usually tests rate of convergence of Newton-Raphson or numerical integration outputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "transform_theory_math",
+    "name": "Transform Theory (Laplace, Fourier, Z-Transform)",
+    "subject": "Engineering Mathematics",
+    "subjectId": "engineering_mathematics",
+    "prerequisites": [
+      "calculus"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Mathematical properties and pairs of Laplace, Fourier, and Z-transforms for solving linear differential equations.",
+    "gateInsight": "GATE tests mathematical properties and ROC criteria in a maths context.",
+    "status": "not_started"
+  },
+  {
+    "id": "kvl_kcl",
+    "name": "KVL and KCL",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [],
+    "leadsTo": [
+      "mesh_analysis",
+      "node_analysis",
+      "source_transformation",
+      "superposition_theorem",
+      "thevenin_theorem",
+      "transient_rc",
+      "transient_rl",
+      "ac_analysis"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 2,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "Kirchhoff's Voltage Law and Kirchhoff's Current Law. The primary foundational conservation laws for charge and energy in circuits, applicable to any lumped circuit.",
+    "gateInsight": "Numerical questions combining independent and dependent sources.",
+    "status": "not_started"
+  },
+  {
+    "id": "mesh_analysis",
+    "name": "Mesh Analysis",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [
+      "superposition_theorem",
+      "thevenin_theorem",
+      "two_port_z"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Loop-current method of analyzing planar circuits. Formulates KVL equations using mesh currents to minimize variable count.",
+    "gateInsight": "Solving for currents in multi-loop circuits with supermesh conditions.",
+    "status": "not_started"
+  },
+  {
+    "id": "node_analysis",
+    "name": "Node Analysis",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [
+      "superposition_theorem",
+      "thevenin_theorem",
+      "two_port_z"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Node-voltage method of circuit analysis. Uses KCL to solve for unknown voltages relative to a reference node.",
+    "gateInsight": "Nodal analysis with dependent sources is highly tested.",
+    "status": "not_started"
+  },
+  {
+    "id": "source_transformation",
+    "name": "Source Transformation",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 5,
+    "description": "Method to simplify circuits by transforming a practical voltage source in series with a resistor to a practical current source in parallel with a resistor.",
+    "gateInsight": "Used to reduce active networks for simpler node/mesh calculations.",
+    "status": "not_started"
+  },
+  {
+    "id": "superposition_theorem",
+    "name": "Superposition Theorem",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl",
+      "mesh_analysis",
+      "node_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "States that in a linear network containing multiple independent sources, the response in any branch is the sum of responses from each source acting alone.",
+    "gateInsight": "Finding voltage/current in circuits with multiple DC sources.",
+    "status": "not_started"
+  },
+  {
+    "id": "thevenin_theorem",
+    "name": "Thevenin's Theorem",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl",
+      "mesh_analysis",
+      "node_analysis"
+    ],
+    "leadsTo": [
+      "norton_theorem",
+      "maximum_power_transfer"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 17,
+    "marksTotal": 28,
+    "yearWiseCount": {
+      "2019": 2,
+      "2020": 1,
+      "2021": 1,
+      "2022": 3,
+      "2023": 6,
+      "2024": 1,
+      "2025": 2,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 10,
+    "description": "Simplifies any linear active network seen from two terminals to an equivalent voltage source in series with an equivalent resistance.",
+    "gateInsight": "Finding equivalent resistance in circuits containing dependent sources.",
+    "status": "not_started"
+  },
+  {
+    "id": "norton_theorem",
+    "name": "Norton's Theorem",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "thevenin_theorem"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Dual of Thevenin's theorem. Simplifies a network to an equivalent current source in parallel with an equivalent resistance.",
+    "gateInsight": "Often tested alongside Thevenin conversions.",
+    "status": "not_started"
+  },
+  {
+    "id": "maximum_power_transfer",
+    "name": "Maximum Power Transfer",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "thevenin_theorem"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 4,
+    "marksTotal": 8,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "Defines the condition under which maximum power is transferred from a source to a load. For complex loads, the load impedance must be the complex conjugate of the source impedance.",
+    "gateInsight": "Numerical calculations involving both resistive and complex impedance loads.",
+    "status": "not_started"
+  },
+  {
+    "id": "transient_rc",
+    "name": "Transient Analysis — RC Circuits",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [
+      "transient_rlc"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 19,
+    "marksTotal": 30,
+    "yearWiseCount": {
+      "2019": 3,
+      "2020": 1,
+      "2021": 4,
+      "2022": 2,
+      "2023": 4,
+      "2024": 2,
+      "2025": 0,
+      "2026": 3
+    },
+    "priority": "High",
+    "estimatedHours": 13,
+    "description": "Studies the time-domain behavior of resistor-capacitor circuits under switching conditions. Focuses on charge/discharge cycles and time constants.",
+    "gateInsight": "Finding capacitor voltage expression v_c(t) and initial currents at t=0+.",
+    "status": "not_started"
+  },
+  {
+    "id": "transient_rl",
+    "name": "Transient Analysis — RL Circuits",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [
+      "transient_rlc"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Studies the transient behavior of resistor-inductor circuits. Analyzes current buildup and decay through the inductor following switch movements.",
+    "gateInsight": "Evaluating inductor current transitions and initial rates of change.",
+    "status": "not_started"
+  },
+  {
+    "id": "transient_rlc",
+    "name": "Transient Analysis — RLC Circuits",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "transient_rc",
+      "transient_rl"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Examines second-order transient systems. Analyzes how series or parallel RLC combinations produce underdamped, critically damped, or overdamped responses.",
+    "gateInsight": "Finding characteristic roots, damping coefficients, and transient curves.",
+    "status": "not_started"
+  },
+  {
+    "id": "ac_analysis",
+    "name": "AC Circuit Analysis (Phasors, Impedance)",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "kvl_kcl"
+    ],
+    "leadsTo": [
+      "ac_power",
+      "series_resonance",
+      "parallel_resonance"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Steady-state analysis of circuits driven by sinusoidal sources. Uses phasors (complex numbers) and complex impedance to replace differential equations with algebraic equations.",
+    "gateInsight": "Solving loops with AC sinusoidal excitation and phase differences.",
+    "status": "not_started"
+  },
+  {
+    "id": "ac_power",
+    "name": "Power in AC Circuits (Real, Reactive, Apparent, Power Factor)",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "ac_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Examines energy flow in AC circuits. Distinguishes between real power dissipated, reactive power stored/released, and apparent power, including power factor calculations.",
+    "gateInsight": "Determining complex power S and power factor corrections.",
+    "status": "not_started"
+  },
+  {
+    "id": "series_resonance",
+    "name": "Series Resonance",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "ac_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "Occurs in a series RLC circuit when inductive and capacitive reactances cancel out, resulting in minimum impedance, maximum current, and unity power factor.",
+    "gateInsight": "Calculating resonant frequency, bandwidth, and quality factor Q.",
+    "status": "not_started"
+  },
+  {
+    "id": "parallel_resonance",
+    "name": "Parallel Resonance",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "ac_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Occurs in a parallel RLC circuit when reactive currents cancel out, resulting in maximum impedance and minimum source current at the resonant frequency.",
+    "gateInsight": "Solving parallel networks for resonance criteria and admittance.",
+    "status": "not_started"
+  },
+  {
+    "id": "two_port_z",
+    "name": "Two-Port Networks — Z Parameters",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "mesh_analysis",
+      "node_analysis"
+    ],
+    "leadsTo": [
+      "two_port_y",
+      "two_port_h",
+      "two_port_abcd",
+      "two_port_interconnections"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Models a network with two ports using impedance parameters, expressing port voltages in terms of port currents under open-circuit conditions.",
+    "gateInsight": "Deriving Z parameters for symmetric T-shaped networks.",
+    "status": "not_started"
+  },
+  {
+    "id": "two_port_y",
+    "name": "Two-Port Networks — Y Parameters",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "two_port_z"
+    ],
+    "leadsTo": [
+      "two_port_interconnections"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Models two-port networks using admittance parameters, expressing port currents in terms of port voltages under short-circuit conditions.",
+    "gateInsight": "Finding Y parameters for Pi networks and parallel interconnected systems.",
+    "status": "not_started"
+  },
+  {
+    "id": "two_port_h",
+    "name": "Two-Port Networks — h Parameters",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "two_port_z"
+    ],
+    "leadsTo": [
+      "two_port_interconnections"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Hybrid parameters expressing input voltage and output current in terms of input current and output voltage. Heavily used in BJT modeling.",
+    "gateInsight": "BJT small-signal models and parameter derivations.",
+    "status": "not_started"
+  },
+  {
+    "id": "two_port_abcd",
+    "name": "Two-Port Networks — ABCD Parameters",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "two_port_z"
+    ],
+    "leadsTo": [
+      "two_port_interconnections"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Transmission parameters expressing input port variables in terms of output port variables. Extremely useful for cascaded networks.",
+    "gateInsight": "Cascade network multiplication and transmission line representation.",
+    "status": "not_started"
+  },
+  {
+    "id": "two_port_interconnections",
+    "name": "Two-Port Networks — Interconnections",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [
+      "two_port_z",
+      "two_port_y",
+      "two_port_h",
+      "two_port_abcd"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 4,
+    "marksTotal": 7,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 0,
+      "2023": 1,
+      "2024": 0,
+      "2025": 0,
+      "2026": 2
+    },
+    "priority": "Medium",
+    "estimatedHours": 8,
+    "description": "Studies how parameters combine when ports are connected in cascade, series, parallel, series-parallel, or parallel-series configurations.",
+    "gateInsight": "Determining overall parameters of cascaded two-port blocks.",
+    "status": "not_started"
+  },
+  {
+    "id": "network_graphs",
+    "name": "Network Graphs (Cut Set, Tie Set, Incidence Matrix)",
+    "subject": "Network Theory",
+    "subjectId": "network_theory",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 0,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 12,
+    "description": "Topological study of network connections. Represents circuits as graphs of nodes and branches to write independent KVL/KCL equations systematically.",
+    "gateInsight": "Finding numbers of trees, reduced incidence matrices, and fundamental loops.",
+    "status": "not_started"
+  },
+  {
+    "id": "semiconductor_basics",
+    "name": "Energy Bands and Semiconductors",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [],
+    "leadsTo": [
+      "pn_junction",
+      "bjt_biasing",
+      "mosfet_characteristics",
+      "jfet_characteristics",
+      "power_devices"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 28,
+    "marksTotal": 42,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 5,
+      "2022": 5,
+      "2023": 1,
+      "2024": 6,
+      "2025": 4,
+      "2026": 5
+    },
+    "priority": "High",
+    "estimatedHours": 17,
+    "description": "Introduces carrier transport, drift and diffusion currents, mobility, resistivity, generation and recombination mechanisms, and Fermi energy levels.",
+    "gateInsight": "Doping concentration, carrier drift, and Fermi level shifts are frequently tested.",
+    "status": "not_started"
+  },
+  {
+    "id": "pn_junction",
+    "name": "PN Junction Diode",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "semiconductor_basics"
+    ],
+    "leadsTo": [
+      "zener_diode",
+      "schottky_diode",
+      "photodiodes_solar"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 3,
+    "marksTotal": 5,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 3,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 13,
+    "description": "Detailed physics of depletion region, built-in potential, junction capacitance, forward and reverse bias current characteristics.",
+    "gateInsight": "Depletion width and built-in potential calculations.",
+    "status": "not_started"
+  },
+  {
+    "id": "zener_diode",
+    "name": "Zener Diode",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "pn_junction"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Zener breakdown and avalanche breakdown mechanisms. Explores current-voltage characteristics and voltage regulation applications.",
+    "gateInsight": "Tested heavily in voltage regulator circuits under Analog Circuits.",
+    "status": "not_started"
+  },
+  {
+    "id": "schottky_diode",
+    "name": "Schottky Diode",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "pn_junction"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Metal-semiconductor junctions. High speed switching diode with low forward voltage drop.",
+    "gateInsight": "Conceptual questions on majority carrier conduction and barrier height.",
+    "status": "not_started"
+  },
+  {
+    "id": "bjt_biasing",
+    "name": "BJT Characteristics and Biasing",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "semiconductor_basics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Bipolar Junction Transistor operations, active/saturation/cutoff modes, current gain, and stability curves.",
+    "gateInsight": "DC load line and Q-point stability parameters.",
+    "status": "not_started"
+  },
+  {
+    "id": "mosfet_characteristics",
+    "name": "MOSFET Characteristics",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "semiconductor_basics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 11,
+    "marksTotal": 19,
+    "yearWiseCount": {
+      "2019": 3,
+      "2020": 1,
+      "2021": 3,
+      "2022": 3,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Metal-Oxide-Semiconductor Field Effect Transistor physics, threshold voltage, channel modulation, linear/saturation equations.",
+    "gateInsight": "Drain current equations in saturation and threshold voltage shifts.",
+    "status": "not_started"
+  },
+  {
+    "id": "jfet_characteristics",
+    "name": "JFET Characteristics",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "semiconductor_basics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Junction Field Effect Transistor operations, pinch-off voltage, and transfer characteristics.",
+    "gateInsight": "Basic bias configuration and pinch-off voltage calculation.",
+    "status": "not_started"
+  },
+  {
+    "id": "power_devices",
+    "name": "Power Devices (SCR, DIAC, TRIAC)",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "semiconductor_basics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Multi-layered power switching devices. Studies firing angles, characteristics, and phase control circuits.",
+    "gateInsight": "Mostly conceptual questions regarding device operation states.",
+    "status": "not_started"
+  },
+  {
+    "id": "photodiodes_solar",
+    "name": "Photodiodes and Solar Cells",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [
+      "pn_junction"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Optoelectronic devices converting optical energy to electrical current. Absorption, efficiency, and responsivity.",
+    "gateInsight": "Calculating responsivity and output current given light intensity.",
+    "status": "not_started"
+  },
+  {
+    "id": "opamp_basics",
+    "name": "Op-Amp Basics and Characteristics",
+    "subject": "Electronic Devices",
+    "subjectId": "electronic_devices",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 12,
+    "description": "Operational Amplifier differential inputs, gain, input/output resistance, CMRR, slew rate, and offset voltages.",
+    "gateInsight": "Ideal vs non-ideal operational characteristics.",
+    "status": "not_started"
+  },
+  {
+    "id": "diode_circuits",
+    "name": "Diode Circuits (Rectifiers, Clippers, Clampers)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [],
+    "leadsTo": [
+      "bjt_amplifiers",
+      "mosfet_amplifiers",
+      "small_signal",
+      "opamp_applications"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 1,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Application of diodes in wave shaping. Rectifiers (half and full wave), clippers (limiting amplitudes), and clampers (adding DC shift).",
+    "gateInsight": "Sketching output waveforms and calculating average DC values.",
+    "status": "not_started"
+  },
+  {
+    "id": "bjt_amplifiers",
+    "name": "BJT Amplifiers",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "diode_circuits"
+    ],
+    "leadsTo": [
+      "multistage_amplifiers",
+      "feedback_amplifiers",
+      "power_amplifiers"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Common-Emitter, Common-Base, and Common-Collector amplifier circuits. Analyzes gain, input impedance, and output impedance.",
+    "gateInsight": "Finding voltage gain and input impedance using hybrid-pi models.",
+    "status": "not_started"
+  },
+  {
+    "id": "mosfet_amplifiers",
+    "name": "MOSFET Amplifiers",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "diode_circuits"
+    ],
+    "leadsTo": [
+      "multistage_amplifiers"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Common-Source, Common-Gate, and Common-Drain amplifier structures. Small signal gain and resistance formulas.",
+    "gateInsight": "Small signal analysis with active loads.",
+    "status": "not_started"
+  },
+  {
+    "id": "small_signal",
+    "name": "Small Signal Equivalent Circuits",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "diode_circuits"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "AC models of transistors replacing diodes and transistors with linear components to evaluate AC parameters.",
+    "gateInsight": "Drawing hybrid-pi models of transistors in active networks.",
+    "status": "not_started"
+  },
+  {
+    "id": "multistage_amplifiers",
+    "name": "Multistage Amplifiers",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "bjt_amplifiers",
+      "mosfet_amplifiers"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Cascaded and cascode configuration of amplifiers, frequency response, bandwidth calculations.",
+    "gateInsight": "Determining lower and upper cut-off frequencies.",
+    "status": "not_started"
+  },
+  {
+    "id": "feedback_amplifiers",
+    "name": "Feedback Amplifiers (Topologies, Effects of Feedback)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "bjt_amplifiers"
+    ],
+    "leadsTo": [
+      "oscillators"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Voltage-series, voltage-shunt, current-series, and current-shunt feedback. Studies stability, gain, bandwidth, and resistances.",
+    "gateInsight": "Identifying feedback topology and calculating closed-loop gain.",
+    "status": "not_started"
+  },
+  {
+    "id": "oscillators",
+    "name": "Oscillators (Barkhausen, RC, LC)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "feedback_amplifiers"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Positive feedback networks. Explores Barkhausen criterion for oscillations, Wein bridge, Phase Shift, Colpitts, and Hartley systems.",
+    "gateInsight": "Determining frequency of oscillation and gain requirements for startup.",
+    "status": "not_started"
+  },
+  {
+    "id": "opamp_applications",
+    "name": "Op-Amp Applications (Inverting, Non-Inverting, Summing, Differentiator, Integrator)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "diode_circuits"
+    ],
+    "leadsTo": [
+      "active_filters",
+      "voltage_regulators"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 11,
+    "marksTotal": 16,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 2,
+      "2022": 2,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1,
+      "2026": 3
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Practical feedback op-amp circuits. Explores linear mathematical circuits and non-linear comparators.",
+    "gateInsight": "Analyzing virtual short circuits and writing nodal equations.",
+    "status": "not_started"
+  },
+  {
+    "id": "active_filters",
+    "name": "Active Filters (Butterworth)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "opamp_applications"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Frequency-selective circuits using active components. Low-pass, high-pass, band-pass, and band-stop Butterworth filters.",
+    "gateInsight": "Calculating cut-off frequencies and filter roll-off rates.",
+    "status": "not_started"
+  },
+  {
+    "id": "voltage_regulators",
+    "name": "Voltage Regulators (Linear, 78xx/79xx)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "opamp_applications"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Maintains constant DC output voltage. Covers Zener shunt regulators, series pass transistor regulators, and IC regulators.",
+    "gateInsight": "Calculating load regulation and current capacities.",
+    "status": "not_started"
+  },
+  {
+    "id": "power_amplifiers",
+    "name": "Power Amplifiers (Class A B AB C)",
+    "subject": "Analog Circuits",
+    "subjectId": "analog_circuits",
+    "prerequisites": [
+      "bjt_amplifiers"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Large signal amplifiers. Studies conduction angles, power efficiency, distortion, and thermal dissipation.",
+    "gateInsight": "Calculating maximum theoretical power efficiency.",
+    "status": "not_started"
+  },
+  {
+    "id": "number_systems",
+    "name": "Number Systems and Conversions",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 7,
+    "description": "Covers decimal, binary, octal, hexadecimal bases, signed representation (1's and 2's complement), and code conversions.",
+    "gateInsight": "Usually direct arithmetic or base conversion questions.",
+    "status": "not_started"
+  },
+  {
+    "id": "boolean_algebra",
+    "name": "Boolean Algebra and De Morgan's",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [],
+    "leadsTo": [
+      "logic_gates",
+      "standard_forms",
+      "kmap_simplification"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 6,
+    "marksTotal": 10,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 2,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1,
+      "2026": 2
+    },
+    "priority": "High",
+    "estimatedHours": 7,
+    "description": "Examines mathematical logic operations, properties, theorems, and De Morgan's theorems for simplifying Boolean expressions.",
+    "gateInsight": "Simplifying Boolean expressions and identifying equivalent gates.",
+    "status": "not_started"
+  },
+  {
+    "id": "logic_gates",
+    "name": "Logic Gates (AND OR NOT NAND NOR XOR XNOR)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "boolean_algebra"
+    ],
+    "leadsTo": [
+      "combinational_multiplexers",
+      "combinational_demultiplexers",
+      "combinational_encoders_decoders",
+      "combinational_adders",
+      "sequential_latches",
+      "hdl_basics",
+      "logic_families"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 16,
+    "marksTotal": 24,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 2,
+      "2021": 3,
+      "2022": 1,
+      "2023": 1,
+      "2024": 2,
+      "2025": 3,
+      "2026": 3
+    },
+    "priority": "High",
+    "estimatedHours": 8,
+    "description": "Fundamental hardware building blocks of digital logic. Realizing logic expressions and comparing gate propagation delays.",
+    "gateInsight": "Determining output logic of gate interconnections.",
+    "status": "not_started"
+  },
+  {
+    "id": "standard_forms",
+    "name": "Standard Forms (SOP POS)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "boolean_algebra"
+    ],
+    "leadsTo": [
+      "kmap_simplification"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 5,
+    "description": "Canonical Sum of Products and Product of Sums representations. Understands minterms, maxterms, and binary listings.",
+    "gateInsight": "Representing functions in terms of sum of minterms or product of maxterms.",
+    "status": "not_started"
+  },
+  {
+    "id": "kmap_simplification",
+    "name": "Karnaugh Map Simplification (2 3 4 variable)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "boolean_algebra",
+      "standard_forms"
+    ],
+    "leadsTo": [
+      "quine_mccluskey"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 1,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Tabular graphical method for minimizing Boolean expressions up to 4 variables. Deals with implicants, essential prime implicants, and don't care conditions.",
+    "gateInsight": "Identifying the number of essential prime implicants.",
+    "status": "not_started"
+  },
+  {
+    "id": "quine_mccluskey",
+    "name": "Quine-McCluskey Method",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "kmap_simplification"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Algorithmic tabular method for simplifying boolean expressions. Essential for functions with large number of variables.",
+    "gateInsight": "Understanding prime implicant charts and cost functions.",
+    "status": "not_started"
+  },
+  {
+    "id": "combinational_multiplexers",
+    "name": "Combinational Circuits — Multiplexers",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Data selectors routing one of several inputs to a single output. Excellent universal logic block for realizing boolean functions.",
+    "gateInsight": "Implementing logic functions using smaller MUXes (e.g. 4-to-1 using 2-to-1).",
+    "status": "not_started"
+  },
+  {
+    "id": "combinational_demultiplexers",
+    "name": "Combinational Circuits — De-Multiplexers",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Data distributors routing a single input to one of multiple outputs. Relates binary select lines to paths.",
+    "gateInsight": "Realizing multi-output decoder functions.",
+    "status": "not_started"
+  },
+  {
+    "id": "combinational_encoders_decoders",
+    "name": "Combinational Circuits — Encoders and Decoders",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [
+      "adc_characteristics",
+      "semiconductor_memories",
+      "microprocessors_8085"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 5,
+    "marksTotal": 8,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 1,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 8,
+    "description": "Translates coded inputs to binary outputs (encoders) or binary inputs to specific output lines (decoders).",
+    "gateInsight": "Designing decoders and implementing Boolean functions.",
+    "status": "not_started"
+  },
+  {
+    "id": "combinational_adders",
+    "name": "Combinational Circuits — Adders (Half Full Ripple Carry Look Ahead)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Circuits performing binary addition. Compares delay limitations of Ripple Carry Adders with Carry Look-Ahead speedups.",
+    "gateInsight": "Calculating maximum delay in multi-bit Ripple Carry Adders.",
+    "status": "not_started"
+  },
+  {
+    "id": "sequential_latches",
+    "name": "Sequential Circuits — Latches (SR D)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [
+      "sequential_flipflops"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Level-triggered bi-stable memory elements. Forms the basis of sequential logic but susceptible to race conditions.",
+    "gateInsight": "Understanding latch transparent states and feedback loops.",
+    "status": "not_started"
+  },
+  {
+    "id": "sequential_flipflops",
+    "name": "Sequential Circuits — Flip Flops (SR D JK T)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "sequential_latches"
+    ],
+    "leadsTo": [
+      "sequential_counters",
+      "sequential_registers"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 4,
+    "marksTotal": 7,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 1,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "Medium",
+    "estimatedHours": 13,
+    "description": "Edge-triggered bi-stable memory elements. Studies characteristic equations, excitation tables, setup/hold times.",
+    "gateInsight": "Conversion of flip-flops and solving flip-flop circuit loops.",
+    "status": "not_started"
+  },
+  {
+    "id": "sequential_counters",
+    "name": "Sequential Circuits — Counters (Synchronous Asynchronous MOD)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "sequential_flipflops"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 7,
+    "marksTotal": 10,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 3,
+      "2021": 1,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "State machines cycling through pre-defined binary counts. Synchronous (parallel clocking) vs Asynchronous (ripple clocking).",
+    "gateInsight": "Finding the MOD of a counter and identifying count sequences.",
+    "status": "not_started"
+  },
+  {
+    "id": "sequential_registers",
+    "name": "Sequential Circuits — Shift Registers",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "sequential_flipflops"
+    ],
+    "leadsTo": [
+      "microprocessors_8085"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Chain of flip-flops storing and shifting binary data. SISO, SIPO, PISO, PIPO configurations and ring/Johnson counters.",
+    "gateInsight": "Output sequence calculations of feedback shift registers.",
+    "status": "not_started"
+  },
+  {
+    "id": "hdl_basics",
+    "name": "HDL Basics (Verilog HDL)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Hardware Description Language syntax and modeling styles (structural, dataflow, behavioral) for digital synthesis.",
+    "gateInsight": "Interpreting Verilog codes for combinational/sequential blocks.",
+    "status": "not_started"
+  },
+  {
+    "id": "adc_characteristics",
+    "name": "ADC Types and Characteristics",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "combinational_encoders_decoders"
+    ],
+    "leadsTo": [
+      "dac_characteristics"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 3,
+    "marksTotal": 6,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 1,
+      "2024": 1,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "Analog-to-Digital Converter types: Flash (fastest), Successive Approximation, Dual-Slope (integration).",
+    "gateInsight": "Calculating conversion times and resolution metrics.",
+    "status": "not_started"
+  },
+  {
+    "id": "dac_characteristics",
+    "name": "DAC Types and Characteristics",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "adc_characteristics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 3,
+    "marksTotal": 4,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 8,
+    "description": "Digital-to-Analog Converter types: Weighted resistor and R-2R ladder networks. Covers step size and resolution.",
+    "gateInsight": "Resolutions and output calculations under binary inputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "semiconductor_memories",
+    "name": "Semiconductor Memories (SRAM DRAM ROM EPROM)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "combinational_encoders_decoders"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Memory structures, read/write cycles, volatile SRAM/DRAM comparison, and non-volatile ROM capacities.",
+    "gateInsight": "Determining memory address ranges and decoder outputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "microprocessors_8085",
+    "name": "Microprocessors (8085 basics)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "combinational_encoders_decoders",
+      "sequential_registers"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "8085 architecture, pin configurations, instruction sets, stack operations, and interrupt vectors.",
+    "gateInsight": "Instruction execution results and register value outputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "logic_families",
+    "name": "Logic Families (TTL CMOS ECL Comparison)",
+    "subject": "Digital Circuits",
+    "subjectId": "digital_circuits",
+    "prerequisites": [
+      "logic_gates"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 2,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 8,
+    "description": "Electronic gate implementations. Compares TTL (bipolar), CMOS (MOSFET, low power), and ECL (emitter-coupled, fastest).",
+    "gateInsight": "Noise margins, fan-out, and propagation delay comparisons.",
+    "status": "not_started"
+  },
+  {
+    "id": "signals_classification",
+    "name": "Signals — Classification and Properties",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [],
+    "leadsTo": [
+      "fourier_series",
+      "fourier_transform"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Deals with continuous vs discrete, energy vs power, periodic vs aperiodic, and even vs odd signal definitions.",
+    "gateInsight": "Determining if a given signal is energy or power.",
+    "status": "not_started"
+  },
+  {
+    "id": "systems_classification",
+    "name": "Systems — Classification and Properties",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [],
+    "leadsTo": [
+      "lti_properties"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Analyzes system characteristics: linearity, time-invariance, causality, stability, memory, and invertibility.",
+    "gateInsight": "Verifying linearity and time-invariance mathematically.",
+    "status": "not_started"
+  },
+  {
+    "id": "lti_properties",
+    "name": "LTI Systems — Properties",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "systems_classification"
+    ],
+    "leadsTo": [
+      "convolution_continuous",
+      "convolution_discrete",
+      "impulse_step_response"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 23,
+    "marksTotal": 37,
+    "yearWiseCount": {
+      "2019": 6,
+      "2020": 1,
+      "2021": 2,
+      "2022": 2,
+      "2023": 4,
+      "2024": 3,
+      "2025": 2,
+      "2026": 3
+    },
+    "priority": "High",
+    "estimatedHours": 10,
+    "description": "Linear Time-Invariant systems. Explores input-output relations, stability criteria, and step response.",
+    "gateInsight": "Checking LTI stability using impulse response absolute integrability.",
+    "status": "not_started"
+  },
+  {
+    "id": "convolution_continuous",
+    "name": "Convolution (Continuous)",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "lti_properties"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 10,
+    "description": "Mathematical operation combining an input signal and impulse response to find the continuous output of an LTI system.",
+    "gateInsight": "Analytical and graphical convolution calculations.",
+    "status": "not_started"
+  },
+  {
+    "id": "convolution_discrete",
+    "name": "Convolution (Discrete)",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "lti_properties"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Discrete-time convolution summing product sequences of inputs and impulse responses.",
+    "gateInsight": "Solving array convolution or tabular sequences.",
+    "status": "not_started"
+  },
+  {
+    "id": "impulse_step_response",
+    "name": "Impulse Response and Step Response",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "lti_properties"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "System output under unit impulse or unit step inputs. Completely characterizes LTI systems.",
+    "gateInsight": "Finding relationships between impulse and step outputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "fourier_series",
+    "name": "Fourier Series (Continuous)",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "signals_classification"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 3,
+    "marksTotal": 6,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 1
+    },
+    "priority": "Medium",
+    "estimatedHours": 13,
+    "description": "Spectral representation of periodic signals using trigonometric or exponential orthogonal terms.",
+    "gateInsight": "Finding Fourier coefficients and average power using Parseval's.",
+    "status": "not_started"
+  },
+  {
+    "id": "fourier_transform",
+    "name": "Fourier Transform (Continuous)",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "signals_classification"
+    ],
+    "leadsTo": [
+      "dtft",
+      "sampling_aliasing",
+      "system_response_freq"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 11,
+    "marksTotal": 16,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 2,
+      "2022": 3,
+      "2023": 3,
+      "2024": 2,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Frequency representation of aperiodic signals. Evaluates spectrum, energy distribution, and dual properties.",
+    "gateInsight": "Transform pairs and scaling/shifting/duality properties.",
+    "status": "not_started"
+  },
+  {
+    "id": "dtft",
+    "name": "DTFT",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "fourier_transform"
+    ],
+    "leadsTo": [
+      "dft_fft",
+      "z_transform"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Discrete-Time Fourier Transform mapping discrete sequences to continuous periodic frequency spectrums.",
+    "gateInsight": "Calculating DTFT spectrum and convergence conditions.",
+    "status": "not_started"
+  },
+  {
+    "id": "dft_fft",
+    "name": "DFT and FFT",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "dtft"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Discrete Fourier Transform sampling the frequency domain. Fast Fourier Transform algorithms (Decimation in Time/Frequency).",
+    "gateInsight": "FFT signal-flow graphs and butterfly computation counts.",
+    "status": "not_started"
+  },
+  {
+    "id": "laplace_transform",
+    "name": "Laplace Transform — Properties and Pairs",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "calculus"
+    ],
+    "leadsTo": [
+      "inverse_laplace",
+      "system_response_freq"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 5,
+    "marksTotal": 6,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 1,
+      "2023": 1,
+      "2024": 1,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Generalizes Fourier transform for unstable signals. Deals with Region of Convergence (ROC) and s-plane analysis.",
+    "gateInsight": "ROC properties and bilateral Laplace transform pairs.",
+    "status": "not_started"
+  },
+  {
+    "id": "inverse_laplace",
+    "name": "Inverse Laplace Transform",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "laplace_transform"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Finding time-domain signals from Laplace transforms using partial fraction expansions.",
+    "gateInsight": "Solving for causal/anti-causal time signals based on ROC.",
+    "status": "not_started"
+  },
+  {
+    "id": "z_transform",
+    "name": "Z-Transform — Properties and Pairs",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "dtft"
+    ],
+    "leadsTo": [
+      "inverse_z"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Discrete equivalent of Laplace transform mapping discrete sequences to the complex z-plane with ROC criteria.",
+    "gateInsight": "Determining ROC of summation sequences.",
+    "status": "not_started"
+  },
+  {
+    "id": "inverse_z",
+    "name": "Inverse Z-Transform",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "z_transform"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Reconstructing discrete sequences from z-domain equations using power series or residue expansions.",
+    "gateInsight": "Long division or partial fraction methods.",
+    "status": "not_started"
+  },
+  {
+    "id": "sampling_aliasing",
+    "name": "Sampling Theorem and Aliasing",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "fourier_transform"
+    ],
+    "leadsTo": [
+      "reconstruction"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 8,
+    "marksTotal": 11,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 2,
+      "2021": 2,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "High",
+    "estimatedHours": 13,
+    "description": "Nyquist criterion for sampling continuous signals without loss. Explores aliasing distortions when sampling below Nyquist rate.",
+    "gateInsight": "Calculating Nyquist rate for modulated/multiplied signals.",
+    "status": "not_started"
+  },
+  {
+    "id": "reconstruction",
+    "name": "Reconstruction of Signals",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "sampling_aliasing"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Passing discrete samples through low-pass filters to recover the original continuous wave.",
+    "gateInsight": "Ideal interpolation filter requirements.",
+    "status": "not_started"
+  },
+  {
+    "id": "system_response_freq",
+    "name": "System Response (Frequency Domain)",
+    "subject": "Signals and Systems",
+    "subjectId": "signals_systems",
+    "prerequisites": [
+      "fourier_transform",
+      "laplace_transform"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Analyzes system behavior using transfer functions H(jw) or H(s), evaluating magnitude and phase distortions.",
+    "gateInsight": "Calculating steady state response to sinusoidal inputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "transfer_functions",
+    "name": "Transfer Functions and Block Diagrams",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [],
+    "leadsTo": [
+      "signal_flow",
+      "time_domain_analysis",
+      "steady_state_error",
+      "pid_controllers"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Linear systems representation in s-domain. Block diagram reduction techniques to find overall transfer functions.",
+    "gateInsight": "Simplifying complex feedback loops to find Y(s)/X(s).",
+    "status": "not_started"
+  },
+  {
+    "id": "signal_flow",
+    "name": "Signal Flow Graphs and Mason's Gain",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "transfer_functions"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Alternative graphical representation of system loops. Uses Mason's Gain formula to find transfer functions directly.",
+    "gateInsight": "Applying Mason's formula on complex graphs with multiple feedback paths.",
+    "status": "not_started"
+  },
+  {
+    "id": "time_domain_analysis",
+    "name": "Time Domain Analysis (First and Second Order Systems)",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "transfer_functions"
+    ],
+    "leadsTo": [
+      "root_locus",
+      "bode_plots",
+      "nyquist_stability",
+      "routh_hurwitz"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 11,
+    "marksTotal": 14,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 4,
+      "2021": 1,
+      "2022": 0,
+      "2023": 1,
+      "2024": 1,
+      "2025": 0,
+      "2026": 3
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Examines transient parameters: rise time, peak time, overshoot, settling time, and natural/damping frequencies.",
+    "gateInsight": "Calculating peak overshoot and settling time for step inputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "steady_state_error",
+    "name": "Steady State Error Analysis",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "transfer_functions"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "System accuracy assessment. Explores positional, velocity, and acceleration error constants for type 0, 1, and 2 systems.",
+    "gateInsight": "Calculating steady-state error given step/ramp/parabolic inputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "root_locus",
+    "name": "Root Locus Construction and Analysis",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "time_domain_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 3,
+    "marksTotal": 4,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Graphical plotting of closed-loop poles as open-loop gain K varies from 0 to infinity. Analyzes system stability.",
+    "gateInsight": "Finding breakaway points, angles of asymptotes, and stability range.",
+    "status": "not_started"
+  },
+  {
+    "id": "bode_plots",
+    "name": "Bode Plots (Gain Phase Margins)",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "time_domain_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Frequency-response logarithmic graphs. Evaluates magnitude and phase changes to determine gain and phase margins.",
+    "gateInsight": "Determining stability, gain margin, and phase margin from plots.",
+    "status": "not_started"
+  },
+  {
+    "id": "nyquist_stability",
+    "name": "Nyquist Stability Criterion",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "time_domain_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Applies Cauchy's principle on polar plots of open-loop transfer functions to verify closed-loop stability.",
+    "gateInsight": "Finding the number of closed-loop poles in the right-half plane.",
+    "status": "not_started"
+  },
+  {
+    "id": "routh_hurwitz",
+    "name": "Routh Hurwitz Criterion",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "time_domain_analysis"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Algebraic method determining stability by checking if any poles lie in the right-half s-plane using coefficients.",
+    "gateInsight": "Finding the range of parameters for stable operation.",
+    "status": "not_started"
+  },
+  {
+    "id": "state_space",
+    "name": "State Space Representation",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "differential_equations"
+    ],
+    "leadsTo": [
+      "controllability_observability"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Time-domain matrix representation of systems using state equations, describing internal states, inputs, and outputs.",
+    "gateInsight": "Formulating state matrices and finding state transition matrix.",
+    "status": "not_started"
+  },
+  {
+    "id": "controllability_observability",
+    "name": "Controllability and Observability",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "state_space"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "System conditions checking if states can be driven to arbitrary values (controllability) or reconstructed from outputs (observability).",
+    "gateInsight": "Using Kalman's or Gilbert's tests on system matrices.",
+    "status": "not_started"
+  },
+  {
+    "id": "pid_controllers",
+    "name": "PID Controllers",
+    "subject": "Control Systems",
+    "subjectId": "control_systems",
+    "prerequisites": [
+      "transfer_functions"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 5,
+    "marksTotal": 9,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 2,
+      "2024": 1,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 10,
+    "description": "Proportional, Integral, and Derivative control configurations. Analyzes their effects on steady-state and transient responses.",
+    "gateInsight": "Tuning controller parameters to stabilize unstable feedback loops.",
+    "status": "not_started"
+  },
+  {
+    "id": "random_processes",
+    "name": "Random Processes and Noise",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [],
+    "leadsTo": [
+      "am_modulation",
+      "fm_modulation",
+      "sampling_pcm",
+      "shannon_theorems"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 20,
+    "description": "Studies stochastic variables over time, autocorrelation, power spectral density, white Gaussian noise, and filtering.",
+    "gateInsight": "Determining autocorrelation properties and average power of noise.",
+    "status": "not_started"
+  },
+  {
+    "id": "am_modulation",
+    "name": "AM Modulation and Demodulation",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "random_processes"
+    ],
+    "leadsTo": [
+      "snr_noise"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 5,
+    "marksTotal": 7,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Amplitude modulation formats (DSB-FC, DSB-SC, SSB, VSB) and envelope detector/coherent recovery circuits.",
+    "gateInsight": "Calculating modulation index, carrier power, and sideband efficiency.",
+    "status": "not_started"
+  },
+  {
+    "id": "fm_modulation",
+    "name": "FM Modulation and Demodulation",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "random_processes"
+    ],
+    "leadsTo": [
+      "pm_modulation",
+      "snr_noise"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 10,
+    "marksTotal": 14,
+    "yearWiseCount": {
+      "2019": 2,
+      "2020": 1,
+      "2021": 1,
+      "2022": 2,
+      "2023": 0,
+      "2024": 2,
+      "2025": 1,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "Frequency Modulation physics. Wide-band vs narrow-band FM, Carson's rule, and phase-locked loop (PLL) recovery.",
+    "gateInsight": "Finding frequency deviation and bandwidth using Carson's rule.",
+    "status": "not_started"
+  },
+  {
+    "id": "pm_modulation",
+    "name": "PM Modulation",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "fm_modulation"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Phase modulation formats. Explores instantaneous phase shift proportional to modulating signals.",
+    "gateInsight": "Distinguishing PM from FM index and calculating maximum frequency.",
+    "status": "not_started"
+  },
+  {
+    "id": "snr_noise",
+    "name": "SNR and Noise in Analog Systems",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "am_modulation",
+      "fm_modulation"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Evaluates Signal-to-Noise Ratio (SNR) improvements in AM vs FM systems under additive white noise.",
+    "gateInsight": "Finding output SNR and figure of merit comparisons.",
+    "status": "not_started"
+  },
+  {
+    "id": "sampling_pcm",
+    "name": "Sampling and Quantisation (PCM)",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "random_processes"
+    ],
+    "leadsTo": [
+      "line_coding",
+      "multiplexing_fdm_tdm"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Pulse Code Modulation. Focuses on uniform/non-uniform quantizers, quantization noise power, and dynamic ranges.",
+    "gateInsight": "Calculating Signal-to-Quantization Noise Ratio (SQNR).",
+    "status": "not_started"
+  },
+  {
+    "id": "line_coding",
+    "name": "Line Coding Techniques",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "sampling_pcm"
+    ],
+    "leadsTo": [
+      "digital_modulation_ask_fsk_psk"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Translates binary sequences to physical waveforms. Compares NRZ, RZ, Manchester, and AMI spectrums.",
+    "gateInsight": "Identifying power spectral density shapes and timing recovery features.",
+    "status": "not_started"
+  },
+  {
+    "id": "digital_modulation_ask_fsk_psk",
+    "name": "Digital Modulation — ASK FSK PSK",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "line_coding"
+    ],
+    "leadsTo": [
+      "digital_modulation_qpsk_qam",
+      "multiple_access_fdma_tdma_cdma",
+      "spread_spectrum"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 4,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "Medium",
+    "estimatedHours": 15,
+    "description": "Amplitude, Frequency, and Phase Shift Keying. Analyzes signal constellations, transmitter/receiver paths.",
+    "gateInsight": "Calculating bandwidth and constellation distances.",
+    "status": "not_started"
+  },
+  {
+    "id": "digital_modulation_qpsk_qam",
+    "name": "Digital Modulation — QPSK QAM",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "digital_modulation_ask_fsk_psk"
+    ],
+    "leadsTo": [
+      "ber_analysis"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Quadrature Phase Shift Keying and Quadrature Amplitude Modulation. Studies bandwidth efficiencies and constellations.",
+    "gateInsight": "Finding constellation coordinates and minimum Euclidean distances.",
+    "status": "not_started"
+  },
+  {
+    "id": "ber_analysis",
+    "name": "BER Analysis",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "digital_modulation_qpsk_qam"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 2,
+    "marksTotal": 3,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "Medium",
+    "estimatedHours": 13,
+    "description": "Bit Error Rate analysis. Evaluates error probability of receivers using Q-function/Complementary Error Function.",
+    "gateInsight": "Bit error probability calculations in matched filter receivers.",
+    "status": "not_started"
+  },
+  {
+    "id": "shannon_theorems",
+    "name": "Shannon's Theorems (Channel Capacity)",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "random_processes"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 6,
+    "marksTotal": 9,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 1,
+      "2025": 3,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 10,
+    "description": "Shannon-Hartley theorem defining maximum error-free data rate over noisy channels based on bandwidth and SNR.",
+    "gateInsight": "Calculating channel capacity C given bandwidth B and SNR.",
+    "status": "not_started"
+  },
+  {
+    "id": "multiplexing_fdm_tdm",
+    "name": "Multiplexing — FDM TDM",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "sampling_pcm"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Frequency Division and Time Division Multiplexing. Transmits multiple signals over a single physical channel.",
+    "gateInsight": "Calculating frame rates and overall bandwidth requirements.",
+    "status": "not_started"
+  },
+  {
+    "id": "multiple_access_fdma_tdma_cdma",
+    "name": "Multiple Access — FDMA TDMA CDMA",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "digital_modulation_ask_fsk_psk"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Techniques allowing multiple users to access communication channels via frequency, time, or orthogonal code separation.",
+    "gateInsight": "Determining chip rate or user capacity in CDMA networks.",
+    "status": "not_started"
+  },
+  {
+    "id": "spread_spectrum",
+    "name": "Spread Spectrum Techniques",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [
+      "digital_modulation_ask_fsk_psk"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "DSSS and FHSS. Spreads signal power over wider bandwidths to resist jamming and intercept.",
+    "gateInsight": "Calculating processing gain and PN sequence lengths.",
+    "status": "not_started"
+  },
+  {
+    "id": "antenna_fundamentals",
+    "name": "Antennas — Fundamentals and Parameters",
+    "subject": "Communications",
+    "subjectId": "communications",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Introduction to radiating elements: gain, directivity, radiation resistance, and effective aperture.",
+    "gateInsight": "Calculating gain from directivity and efficiency.",
+    "status": "not_started"
+  },
+  {
+    "id": "vector_calculus_em",
+    "name": "Vector Calculus (Gradient Divergence Curl)",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [],
+    "leadsTo": [
+      "electrostatics",
+      "magnetostatics"
+    ],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Gradient, divergence, curl vector fields. Explores Gauss divergence theorem and Stokes curl theorem.",
+    "gateInsight": "Evaluating divergence or curl of coordinate fields.",
+    "status": "not_started"
+  },
+  {
+    "id": "electrostatics",
+    "name": "Electrostatics (Coulomb Gauss)",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "vector_calculus_em"
+    ],
+    "leadsTo": [
+      "electric_potential",
+      "conductors_dielectrics",
+      "maxwells_equations"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Electric field strength, charge distributions, Coulomb's Law, and Gauss's flux law.",
+    "gateInsight": "Finding electric fields for spherical or cylindrical structures.",
+    "status": "not_started"
+  },
+  {
+    "id": "electric_potential",
+    "name": "Electric Potential and Energy",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "electrostatics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Voltage difference, energy stored in static fields, and potential gradients.",
+    "gateInsight": "Potential calculations at discrete points.",
+    "status": "not_started"
+  },
+  {
+    "id": "conductors_dielectrics",
+    "name": "Conductors and Dielectrics",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "electrostatics"
+    ],
+    "leadsTo": [
+      "capacitance"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Polarisation of materials, boundary conditions at interface between two media.",
+    "gateInsight": "Evaluating boundary fields E and D across interfaces.",
+    "status": "not_started"
+  },
+  {
+    "id": "capacitance",
+    "name": "Capacitance",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "conductors_dielectrics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 8,
+    "description": "Charge storage structures. Calculates capacitance for parallel plate, coaxial, and spherical shells.",
+    "gateInsight": "Calculating capacitance with multi-layered dielectrics.",
+    "status": "not_started"
+  },
+  {
+    "id": "magnetostatics",
+    "name": "Magnetostatics (Biot Savart Ampere)",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "vector_calculus_em"
+    ],
+    "leadsTo": [
+      "magnetic_materials",
+      "faradays_law",
+      "maxwells_equations"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Magnetic fields of currents, Biot-Savart Law, and Ampere's circuital law.",
+    "gateInsight": "Calculating magnetic field intensity H of line/loop currents.",
+    "status": "not_started"
+  },
+  {
+    "id": "magnetic_materials",
+    "name": "Magnetic Materials and Inductance",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "magnetostatics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Permeability, magnetic boundary conditions, self and mutual inductance calculations.",
+    "gateInsight": "Inductance of coax lines or toroids.",
+    "status": "not_started"
+  },
+  {
+    "id": "faradays_law",
+    "name": "Faraday's Law and Inductance",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "magnetostatics"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Electromagnetic induction, induced EMF, and displacement currents.",
+    "gateInsight": "Calculating induced voltage in moving loops.",
+    "status": "not_started"
+  },
+  {
+    "id": "maxwells_equations",
+    "name": "Maxwell's Equations (Differential Integral)",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "electrostatics",
+      "magnetostatics"
+    ],
+    "leadsTo": [
+      "plane_waves",
+      "transmission_lines_parameters",
+      "waveguides_rectangular"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 9,
+    "marksTotal": 14,
+    "yearWiseCount": {
+      "2019": 2,
+      "2020": 0,
+      "2021": 1,
+      "2022": 2,
+      "2023": 2,
+      "2024": 1,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 15,
+    "description": "The four equations forming the core of electromagnetics in differential/integral formats.",
+    "gateInsight": "Matching equations or validating divergence/curl values.",
+    "status": "not_started"
+  },
+  {
+    "id": "plane_waves",
+    "name": "Wave Equation and Plane Waves",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "maxwells_equations"
+    ],
+    "leadsTo": [
+      "polarisation",
+      "skin_effect",
+      "antenna_fundamentals_em"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 1,
+    "marksTotal": 2,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 15,
+    "description": "Wave propagation in lossy and lossless media, phase velocity, and wave impedance.",
+    "gateInsight": "Finding wave parameters like attenuation and phase constants.",
+    "status": "not_started"
+  },
+  {
+    "id": "polarisation",
+    "name": "Polarisation of Waves",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "plane_waves"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Describes electric field vector path: linear, circular, and elliptical polarisation.",
+    "gateInsight": "Identifying polarisation state from electric field equations.",
+    "status": "not_started"
+  },
+  {
+    "id": "skin_effect",
+    "name": "Skin Effect and Poynting Vector",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "plane_waves"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Poynting theorem of power flow, skin depth calculation in conductors.",
+    "gateInsight": "Calculating average power density and skin depth.",
+    "status": "not_started"
+  },
+  {
+    "id": "transmission_lines_parameters",
+    "name": "Transmission Lines — Parameters",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "maxwells_equations"
+    ],
+    "leadsTo": [
+      "transmission_lines_reflection"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 13,
+    "description": "Distributed models of lines (R, L, G, C), propagation constant, and wave impedance.",
+    "gateInsight": "Finding characteristic impedance of lossless lines.",
+    "status": "not_started"
+  },
+  {
+    "id": "transmission_lines_reflection",
+    "name": "Transmission Lines — Reflection and VSWR",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "transmission_lines_parameters"
+    ],
+    "leadsTo": [
+      "smith_chart"
+    ],
+    "isStartingPoint": false,
+    "pyqCount": 6,
+    "marksTotal": 8,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 1,
+      "2022": 0,
+      "2023": 0,
+      "2024": 2,
+      "2025": 1,
+      "2026": 0
+    },
+    "priority": "High",
+    "estimatedHours": 13,
+    "description": "Mismatch analysis. Explores reflection coefficient, voltage standing wave ratio, and stub matching.",
+    "gateInsight": "Calculating VSWR or input impedance of shorted lines.",
+    "status": "not_started"
+  },
+  {
+    "id": "smith_chart",
+    "name": "Transmission Lines — Smith Chart",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "transmission_lines_reflection"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Polar plot tool representing impedance transformations and reflection coefficients.",
+    "gateInsight": "Interpreting points or reflection angles on charts.",
+    "status": "not_started"
+  },
+  {
+    "id": "waveguides_rectangular",
+    "name": "Waveguides (Rectangular)",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "maxwells_equations"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 7,
+    "marksTotal": 13,
+    "yearWiseCount": {
+      "2019": 2,
+      "2020": 2,
+      "2021": 1,
+      "2022": 1,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 13,
+    "description": "hollow metal pipes guiding waves. Calculates cut-off frequencies and phase/group velocities for TE/TM modes.",
+    "gateInsight": "Calculating cut-off frequency of dominant TE10 mode.",
+    "status": "not_started"
+  },
+  {
+    "id": "antenna_fundamentals_em",
+    "name": "Antennas — Fundamentals",
+    "subject": "Electromagnetics",
+    "subjectId": "electromagnetics",
+    "prerequisites": [
+      "plane_waves"
+    ],
+    "leadsTo": [],
+    "isStartingPoint": false,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Radiation pattern, gain, directivity, and radiation resistance of wire antennas.",
+    "gateInsight": "Directivity and radiation calculations.",
+    "status": "not_started"
+  },
+  {
+    "id": "verbal_grammar",
+    "name": "Verbal Ability — Grammar",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 9,
+    "marksTotal": 12,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 3,
+      "2021": 2,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1,
+      "2026": 2
+    },
+    "priority": "High",
+    "estimatedHours": 10,
+    "description": "Articles, prepositions, subject-verb agreement, tenses, and conjunctions.",
+    "gateInsight": "Grammatical correction and sentence restructuring.",
+    "status": "not_started"
+  },
+  {
+    "id": "verbal_vocabulary",
+    "name": "Verbal Ability — Vocabulary",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Words, phrases, synonyms, antonyms, and contextual usage.",
+    "gateInsight": "Filling in vocabulary blanks.",
+    "status": "not_started"
+  },
+  {
+    "id": "verbal_reading",
+    "name": "Verbal Ability — Reading",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 12,
+    "description": "Reading comprehension passages, extracting core ideas and inferences.",
+    "gateInsight": "Deducing facts from passages.",
+    "status": "not_started"
+  },
+  {
+    "id": "verbal_sentence_completion",
+    "name": "Verbal Ability — Sentence Completion",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 10,
+    "description": "Completing logical and coherent paragraphs with appropriate clauses.",
+    "gateInsight": "Identifying logical flow in sentences.",
+    "status": "not_started"
+  },
+  {
+    "id": "numerical_arithmetic",
+    "name": "Numerical Ability — Arithmetic",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 48,
+    "marksTotal": 70,
+    "yearWiseCount": {
+      "2019": 9,
+      "2020": 2,
+      "2021": 5,
+      "2022": 8,
+      "2023": 7,
+      "2024": 6,
+      "2025": 6,
+      "2026": 5
+    },
+    "priority": "High",
+    "estimatedHours": 12,
+    "description": "Percentages, profit and loss, interest, time and work, speed and distance.",
+    "gateInsight": "Word problems with algebraic equations.",
+    "status": "not_started"
+  },
+  {
+    "id": "numerical_ratios",
+    "name": "Numerical Ability — Ratios Proportions Mixtures",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 12,
+    "description": "Ratios, mixtures, proportions, and average ages.",
+    "gateInsight": "Calculating mixture ratios and shared work outputs.",
+    "status": "not_started"
+  },
+  {
+    "id": "numerical_number_theory",
+    "name": "Numerical Ability — Number Theory",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 12,
+    "description": "Permutations, combinations, series, logic of numbers, and probability basics.",
+    "gateInsight": "Sequences, series sums, and arrangements.",
+    "status": "not_started"
+  },
+  {
+    "id": "numerical_data_interpretation",
+    "name": "Numerical Ability — Data Interpretation",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 11,
+    "marksTotal": 18,
+    "yearWiseCount": {
+      "2019": 1,
+      "2020": 2,
+      "2021": 2,
+      "2022": 0,
+      "2023": 1,
+      "2024": 2,
+      "2025": 2,
+      "2026": 1
+    },
+    "priority": "High",
+    "estimatedHours": 12,
+    "description": "Bar charts, pie charts, tables, line graphs, and data analysis.",
+    "gateInsight": "Extracting percentage gains from bar charts.",
+    "status": "not_started"
+  },
+  {
+    "id": "analytical_puzzles",
+    "name": "Analytical Reasoning — Puzzles",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 8,
+    "marksTotal": 13,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 1,
+      "2021": 1,
+      "2022": 1,
+      "2023": 2,
+      "2024": 0,
+      "2025": 1,
+      "2026": 2
+    },
+    "priority": "High",
+    "estimatedHours": 12,
+    "description": "Seating arrangements, spatial relationships, and logical grid puzzles.",
+    "gateInsight": "Arranging elements under constraints.",
+    "status": "not_started"
+  },
+  {
+    "id": "analytical_logical_deduction",
+    "name": "Analytical Reasoning — Logical Deduction",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 0,
+    "marksTotal": 0,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Low",
+    "estimatedHours": 12,
+    "description": "Syllogisms, logical statements, and deduction of conclusions.",
+    "gateInsight": "Evaluating statement validity and conclusions.",
+    "status": "not_started"
+  },
+  {
+    "id": "spatial_aptitude",
+    "name": "Spatial Aptitude — Shapes, Folding, Cutting",
+    "subject": "General Aptitude",
+    "subjectId": "general_aptitude",
+    "prerequisites": [],
+    "leadsTo": [],
+    "isStartingPoint": true,
+    "pyqCount": 4,
+    "marksTotal": 7,
+    "yearWiseCount": {
+      "2019": 0,
+      "2020": 2,
+      "2021": 0,
+      "2022": 1,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+    },
+    "priority": "Medium",
+    "estimatedHours": 12,
+    "description": "Transformation of 2D/3D shapes, pattern matching, paper folding, paper cutting, and mental rotation tasks.",
+    "gateInsight": "Determining mirror images, folded shapes, or rotated grid layouts.",
+    "status": "not_started"
+  }
+]

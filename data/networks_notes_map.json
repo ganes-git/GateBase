@@ -1,0 +1,158 @@
+[
+  {
+    "groupName": "Basic Circuit Laws and Elements",
+    "topics": [
+      {
+        "noteTopicName": "Basic Laws (KVL/KCL)",
+        "gateSubtopic": "KVL and KCL",
+        "keyFormulas": "V = I * R, Sum of voltages in loop = 0, Sum of currents at node = 0",
+        "exampleTypes": "Simple resistive circuits with independent voltage and current sources"
+      },
+      {
+        "noteTopicName": "Mesh Loop Analysis",
+        "gateSubtopic": "Mesh Analysis",
+        "keyFormulas": "R_11 * I_1 - R_12 * I_2 = V_s1, Supermesh equations if current source lies between loops",
+        "exampleTypes": "Mesh analysis with dependent sources and supermesh scenarios"
+      },
+      {
+        "noteTopicName": "Node Voltage Analysis",
+        "gateSubtopic": "Node Analysis",
+        "keyFormulas": "G_11 * V_1 - G_12 * V_2 = I_s1, Supernode equations if voltage source is between nodes",
+        "exampleTypes": "Nodal analysis with dependent current sources, supernode problems"
+      },
+      {
+        "noteTopicName": "Source Conversion",
+        "gateSubtopic": "Source Transformation",
+        "keyFormulas": "V_s = I_s * R_p in series, I_s = V_s / R_s in parallel",
+        "exampleTypes": "Simplifying complex resistive networks using source conversion"
+      }
+    ]
+  },
+  {
+    "groupName": "Circuit Theorems",
+    "topics": [
+      {
+        "noteTopicName": "Superposition Principle",
+        "gateSubtopic": "Superposition Theorem",
+        "keyFormulas": "Total response = Sum of individual responses (inactive voltage sources = short, inactive current sources = open)",
+        "exampleTypes": "Response calculation in circuits containing multiple independent and dependent sources (dependent sources are never deactivated)"
+      },
+      {
+        "noteTopicName": "Thevenin's Theorem",
+        "gateSubtopic": "Thevenin's Theorem",
+        "keyFormulas": "V_th = Open circuit voltage (V_oc), R_th = V_oc / I_sc, V_L = V_th * (R_L / (R_th + R_L))",
+        "exampleTypes": "Finding Thevenin equivalent for active networks, especially with dependent sources where independent sources must be turned off and an external 1V/1A source applied"
+      },
+      {
+        "noteTopicName": "Norton's Equivalent",
+        "gateSubtopic": "Norton's Theorem",
+        "keyFormulas": "I_N = Short circuit current (I_sc), R_N = R_th",
+        "exampleTypes": "Finding short-circuit current across terminals, conversions between Thevenin and Norton equivalents"
+      },
+      {
+        "noteTopicName": "Maximum Power Transfer",
+        "gateSubtopic": "Maximum Power Transfer",
+        "keyFormulas": "R_L = R_th (resistive load), Z_L = Z_th* (complex load), P_max = V_th^2 / (4 * R_th)",
+        "exampleTypes": "Finding load resistor for max power transfer, calculating power dissipated under maximum transfer conditions"
+      }
+    ]
+  },
+  {
+    "groupName": "Transient Analysis",
+    "topics": [
+      {
+        "noteTopicName": "First Order RC Circuits",
+        "gateSubtopic": "Transient Analysis — RC Circuits",
+        "keyFormulas": "v_C(t) = v_C(infinity) + [v_C(0+) - v_C(infinity)] * e^(-t/tau), tau = R_eq * C",
+        "exampleTypes": "Zero-input and step responses of RC circuits, calculation of initial values at t=0+ using t=0- continuity"
+      },
+      {
+        "noteTopicName": "First Order RL Circuits",
+        "gateSubtopic": "Transient Analysis — RL Circuits",
+        "keyFormulas": "i_L(t) = i_L(infinity) + [i_L(0+) - i_L(infinity)] * e^(-t/tau), tau = L / R_eq",
+        "exampleTypes": "RL circuit transient response, determination of current through inductor and voltage across resistor as a function of time"
+      },
+      {
+        "noteTopicName": "Second Order RLC Circuits",
+        "gateSubtopic": "Transient Analysis — RLC Circuits",
+        "keyFormulas": "alpha = R / (2L) (series), omega_0 = 1 / sqrt(L*C), damping ratio = alpha / omega_0, s^2 + 2*alpha*s + omega_0^2 = 0",
+        "exampleTypes": "Underdamped, overdamped, and critically damped series/parallel RLC circuit transient analysis"
+      }
+    ]
+  },
+  {
+    "groupName": "AC Circuit Analysis and Resonance",
+    "topics": [
+      {
+        "noteTopicName": "Sinusoidal Steady State",
+        "gateSubtopic": "AC Circuit Analysis (Phasors, Impedance)",
+        "keyFormulas": "Z = R + jX, V = I * Z (phasor form), phase difference phi = theta_v - theta_i",
+        "exampleTypes": "Impedance calculations in AC networks, phasor diagrams, voltage/current division in AC circuits"
+      },
+      {
+        "noteTopicName": "AC Power Calculations",
+        "gateSubtopic": "Power in AC Circuits (Real, Reactive, Apparent, Power Factor)",
+        "keyFormulas": "P = V_rms * I_rms * cos(phi), Q = V_rms * I_rms * sin(phi), S = P + jQ = V_rms * I_rms*, p.f. = cos(phi)",
+        "exampleTypes": "Calculating real, reactive, and complex power, power factor improvement in lagging loads"
+      },
+      {
+        "noteTopicName": "Series Resonant Circuits",
+        "gateSubtopic": "Series Resonance",
+        "keyFormulas": "omega_0 = 1 / sqrt(L*C), Q = (omega_0 * L) / R, Bandwidth BW = omega_0 / Q = R / L",
+        "exampleTypes": "Calculating resonant frequency, half-power frequencies, voltage magnification across L and C in series resonance"
+      },
+      {
+        "noteTopicName": "Parallel Resonant Circuits",
+        "gateSubtopic": "Parallel Resonance",
+        "keyFormulas": "omega_0 = 1 / sqrt(L*C), Q = R / (omega_0 * L) = omega_0 * R * C, BW = 1 / (R * C)",
+        "exampleTypes": "Calculating parallel resonance impedance, current magnification, frequency selection"
+      }
+    ]
+  },
+  {
+    "groupName": "Two-Port Networks",
+    "topics": [
+      {
+        "noteTopicName": "Impedance Parameters",
+        "gateSubtopic": "Two-Port Networks — Z Parameters",
+        "keyFormulas": "V_1 = z_11 * I_1 + z_12 * I_2, V_2 = z_21 * I_1 + z_22 * I_2, Condition for symmetry: z_11 = z_22, reciprocity: z_12 = z_21",
+        "exampleTypes": "Calculating Z-parameters of T networks, networks containing dependent sources"
+      },
+      {
+        "noteTopicName": "Admittance Parameters",
+        "gateSubtopic": "Two-Port Networks — Y Parameters",
+        "keyFormulas": "I_1 = y_11 * V_1 + y_12 * V_2, I_2 = y_21 * V_1 + y_22 * V_2, Condition for symmetry: y_11 = y_22, reciprocity: y_12 = y_21",
+        "exampleTypes": "Calculating Y-parameters of Pi networks, direct mesh-to-nodal conversion relations"
+      },
+      {
+        "noteTopicName": "Hybrid Parameters",
+        "gateSubtopic": "Two-Port Networks — h Parameters",
+        "keyFormulas": "V_1 = h_11 * I_1 + h_12 * V_2, I_2 = h_21 * I_1 + h_22 * V_2, Condition for symmetry: Delta_h = 1, reciprocity: h_12 = -h_21",
+        "exampleTypes": "Finding h-parameters for transistor model circuits (hybrid equivalent of BJT)"
+      },
+      {
+        "noteTopicName": "Transmission Parameters",
+        "gateSubtopic": "Two-Port Networks — ABCD Parameters",
+        "keyFormulas": "V_1 = A * V_2 - B * I_2, I_1 = C * V_2 - D * I_2, Condition for symmetry: A = D, reciprocity: AD - BC = 1",
+        "exampleTypes": "Deriving ABCD parameters for transmission lines, series elements, shunt elements"
+      },
+      {
+        "noteTopicName": "Network Connections",
+        "gateSubtopic": "Two-Port Networks — Interconnections",
+        "keyFormulas": "Cascade: [T_total] = [T_A] * [T_B], Series: [Z_total] = [Z_A] + [Z_B], Parallel: [Y_total] = [Y_A] + [Y_B]",
+        "exampleTypes": "Determining parameters of combined networks (cascade, series, parallel connections)"
+      }
+    ]
+  },
+  {
+    "groupName": "Network Topology",
+    "topics": [
+      {
+        "noteTopicName": "Graph Theory",
+        "gateSubtopic": "Network Graphs (Cut Set, Tie Set, Incidence Matrix)",
+        "keyFormulas": "Twig count = n - 1, Link count = b - n + 1, Fundamental Loop (f-loop) equations, Cut-set equations",
+        "exampleTypes": "Drawing graph, tree, co-tree of networks, writing Reduced Incidence, Tie-set, Cut-set matrices"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+# ─── QUESTION PAPERS — NEVER PUSH ───────────────────────
+*.pdf
+*.PDF
+ECE_2019
+ECE_2020
+ECE_2021*
+ECE_2022*
+ECE_2023*
+ECE_2024*
+ECE_2025*
+ECE_2026*
+question_papers/
+papers/
+
+# ─── CLASSROOM NOTES — NEVER PUSH ───────────────────────
+Networks
+Networks.*
+
+# Date-named note files (pattern: DD-MM-YYYY or DDMMYYYY)
+[0-9][0-9]-[0-9][0-9]-[0-9][0-9][0-9][0-9].*
+[0-9][0-9][0-9][0-9][0-9][0-9][0-9][0-9].*
+notes/
+scans/
+uploads/
+classroom_notes/
+
+# ─── ENVIRONMENT AND SECRET FILES — NEVER PUSH ───────────
+.env
+.env.*
+.envrc
+config.secret.*
+secrets.*
+*.key
+*.token
+
+# ─── SYSTEM AND TEMP FILES ───────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+node_modules/
+.vscode/
+pycache/
+extractor/
+extracted_text/
+analyze_chars.js
+chars_report.json
+server.js

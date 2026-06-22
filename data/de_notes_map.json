@@ -1,0 +1,73 @@
+[
+  {
+    "date": "2026-05-30",
+    "fileName": "30_5_26.pdf",
+    "sessionTopic": "Number Systems & Boolean Algebra",
+    "syllabusMappings": [
+      "Number Systems and Conversions",
+      "Boolean Algebra and De Morgan's"
+    ],
+    "keyFormulas": "De Morgan's: (A+B)' = A'B', (AB)' = A'+B'; Base conversion base-r to decimal",
+    "exampleTypes": "Base-r conversion arithmetic, binary/octal/hex conversions, proving Boolean theorems"
+  },
+  {
+    "date": "2026-05-31",
+    "fileName": "31_5_26.pdf",
+    "sessionTopic": "Logic Gates & Minimization",
+    "syllabusMappings": [
+      "Logic Gates (AND OR NOT NAND NOR XOR XNOR)",
+      "Standard Forms (SOP POS)",
+      "Karnaugh Map Simplification (2 3 4 variable)"
+    ],
+    "keyFormulas": "SOP = Sum of products (minterms), POS = Product of sums (maxterms), Gray Code mapping in K-Maps",
+    "exampleTypes": "Simplifying Boolean functions using 3-variable and 4-variable K-Maps, logic gate implementations using only NAND or NOR gates"
+  },
+  {
+    "date": "2026-06-06",
+    "fileName": "6_6_26.pdf",
+    "sessionTopic": "Combinational Logic Circuits",
+    "syllabusMappings": [
+      "Combinational Circuits — Multiplexers",
+      "Combinational Circuits — De-Multiplexers",
+      "Combinational Circuits — Encoders and Decoders",
+      "Combinational Circuits — Adders (Half Full Ripple Carry Look Ahead)"
+    ],
+    "keyFormulas": "Half Adder: Sum = A XOR B, Carry = AB; Full Adder: Sum = A XOR B XOR C, Carry = AB + BC + CA",
+    "exampleTypes": "Implementing Boolean functions using Multiplexers (MUX), designing Decoders, Ripple Carry Adder delay calculation, Carry Look-Ahead Adder speedups"
+  },
+  {
+    "date": "2026-06-07",
+    "fileName": "7_6_26 part 1 & 2.pdf",
+    "sessionTopic": "Latches and Flip-Flops",
+    "syllabusMappings": [
+      "Sequential Circuits — Latches (SR D)",
+      "Sequential Circuits — Flip Flops (SR D JK T)"
+    ],
+    "keyFormulas": "JK Characteristic: Q(next) = J Q' + K' Q, T Characteristic: Q(next) = T XOR Q, D Characteristic: Q(next) = D",
+    "exampleTypes": "Excitation tables of flip-flops, converting one flip-flop type to another (e.g. JK to D), analyzing latch vs flip-flop behavior, timing diagrams"
+  },
+  {
+    "date": "2026-06-13",
+    "fileName": "13_6_26.pdf",
+    "sessionTopic": "Counters & Shift Registers",
+    "syllabusMappings": [
+      "Sequential Circuits — Counters (Synchronous Asynchronous MOD)",
+      "Sequential Circuits — Shift Registers"
+    ],
+    "keyFormulas": "MOD number = 2^n (for full counter), frequency of MOD-N counter output = f_in / N",
+    "exampleTypes": "Designing synchronous counter sequence using state tables, ripple counter delay, ring counter, Johnson counter, shift register conversions (SISO, SIPO, PISO, PIPO)"
+  },
+  {
+    "date": "2026-06-14",
+    "fileName": "14_6_26 part 1 & 2.pdf",
+    "sessionTopic": "ADC, DAC, Memories & Logic Families",
+    "syllabusMappings": [
+      "ADC Types and Characteristics",
+      "DAC Types and Characteristics",
+      "Semiconductor Memories (SRAM DRAM ROM EPROM)",
+      "Logic Families (TTL CMOS ECL Comparison)"
+    ],
+    "keyFormulas": "DAC Resolution = V_ref / (2^n - 1), ADC Conversion Time: Flash (fastest, 1 clock cycle), Successive Approx (n cycles), Dual Slope (slow but accurate)",
+    "exampleTypes": "Calculating analog output of R-2R ladder DAC, conversion time calculations for successive approximation ADCs, memory decoding, comparing logic families on speed, power, and noise margin"
+  }
+]

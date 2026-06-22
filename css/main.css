@@ -1,0 +1,454 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap');
+
+:root {
+  /* COLOR SYSTEM */
+  --bg-base         : #0C0E13;
+  --bg-surface      : #13161F;
+  --bg-elevated     : #1A1E2B;
+  --border-subtle   : #1F2436;
+  --border-active   : #F5A623;
+
+  --accent-amber    : #F5A623;
+  --accent-blue     : #3D8EFF;
+  --accent-teal     : #1DBFA3;
+  --accent-red      : #FF5C5C;
+
+  --priority-high   : #FF5C5C;
+  --priority-medium : #F5A623;
+  --priority-low    : #3D8EFF;
+
+  --text-primary    : #EDF0F7;
+  --text-secondary  : #7D849C;
+  --text-disabled   : #3C4156;
+
+  --shadow-card     : 0 1px 3px rgba(0,0,0,0.4);
+  --shadow-hover    : 0 0 0 1px #F5A623, 0 4px 16px rgba(245,166,35,0.12);
+
+  /* TYPOGRAPHY */
+  --font-heading    : 'Space Grotesk', sans-serif;
+  --font-body       : 'Inter', sans-serif;
+
+  --text-xs         : 11px;
+  --text-sm         : 13px;
+  --text-base       : 15px;
+  --text-md         : 17px;
+  --text-lg         : 21px;
+  --text-xl         : 27px;
+  --text-2xl        : 34px;
+  --text-3xl        : 44px;
+
+  /* SPACING SYSTEM */
+  --space-1         : 4px;
+  --space-2         : 8px;
+  --space-3         : 12px;
+  --space-4         : 16px;
+  --space-5         : 20px;
+  --space-6         : 24px;
+  --space-8         : 32px;
+  --space-10        : 40px;
+  --space-12        : 48px;
+  --space-16        : 64px;
+}
+
+/* RESET */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  height: 100%;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-amber);
+}
+
+/* HEADINGS */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+a:hover {
+  color: var(--accent-amber);
+}
+
+/* UTILITY CLASSES */
+.text-xs { font-size: var(--text-xs); line-height: 1.4; letter-spacing: 0.05em; }
+.text-sm { font-size: var(--text-sm); line-height: 1.5; }
+.text-base { font-size: var(--text-base); line-height: 1.65; }
+.text-md { font-size: var(--text-md); line-height: 1.5; }
+.text-lg { font-size: var(--text-lg); line-height: 1.35; }
+.text-xl { font-size: var(--text-xl); line-height: 1.25; }
+.text-2xl { font-size: var(--text-2xl); line-height: 1.15; }
+.text-3xl { font-size: var(--text-3xl); line-height: 1.1; }
+
+.font-heading { font-family: var(--font-heading); }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.text-primary { color: var(--text-primary); }
+.text-secondary { color: var(--text-secondary); }
+.text-disabled { color: var(--text-disabled); }
+
+.flex { display: flex; }
+.align-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-column { flex-direction: column; }
+.flex-wrap { flex-wrap: wrap; }
+
+.mb-1 { margin-bottom: var(--space-1); }
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-6 { margin-bottom: var(--space-6); }
+.mb-8 { margin-bottom: var(--space-8); }
+
+.mr-1 { margin-right: var(--space-1); }
+.mr-2 { margin-right: var(--space-2); }
+.mr-3 { margin-right: var(--space-3); }
+.mr-4 { margin-right: var(--space-4); }
+
+.gap-1 { gap: var(--space-1); }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-6 { gap: var(--space-6); }
+
+/* REDUCED MOTION */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* PRINT LAYOUT — screen hides these, print shows them */
+.print-footer,
+.print-only {
+  display: none;
+}
+
+@media print {
+
+  /* ─── PAGE SETUP ─────────────────────────────────────────── */
+  @page {
+    size: A4 portrait;
+    margin: 18mm 14mm 28mm 14mm; /* extra bottom margin leaves room for footer */
+  }
+
+  /* ─── BASE RESET ─────────────────────────────────────────── */
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  /* ─── HIDE SCREEN-ONLY ELEMENTS ─────────────────────────── */
+  .sidebar,
+  .top-bar,
+  .no-print,
+  .breadcrumb,
+  .mobile-nav-header,
+  #mobile-menu-btn,
+  button:not(.print-only),
+  .btn:not(.print-only),
+  select,
+  input[type="checkbox"],
+  input[type="number"],
+  input[type="date"],
+  .toggle-group,
+  .checkbox-group,
+  .planner-panel,
+  #planner-input-panel,
+  .start-banner,
+  .question-card,
+  .page-view > section,
+  .page-view > div:not(.planner-results),
+  .circuit-overlay,
+  .week-details-inline {
+    display: none !important;
+  }
+
+  /* ─── SHOW PRINT-ONLY ELEMENTS ──────────────────────────── */
+  .print-only,
+  #plan-print-summary {
+    display: block !important;
+  }
+
+  /* ─── LAYOUT RESET FOR PRINT ─────────────────────────────── */
+  .app-wrapper {
+    display: block !important;
+  }
+
+  .content-container {
+    margin-left: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .content-inner {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .card {
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin-bottom: 4px !important;
+    overflow: visible !important;
+  }
+
+  .print-title {
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 24pt !important;
+    font-weight: 700 !important;
+    color: #000000 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .print-subtitle {
+    font-size: 12pt !important;
+    color: #444444 !important;
+    font-style: italic !important;
+    margin-bottom: 0 !important;
+  }
+
+  .print-divider {
+    width: 100px !important;
+    height: 2px !important;
+    background: #000000 !important;
+    margin: 20px auto !important;
+  }
+
+  .print-section {
+    text-align: left !important;
+    margin: 16px auto !important;
+    width: 100% !important;
+    max-width: 520px !important;
+  }
+
+  .print-section h3 {
+    font-family: 'Space Grotesk', sans-serif !important;
+    font-size: 11pt !important;
+    border-bottom: 1.5px solid #000000 !important;
+    padding-bottom: 4px !important;
+    margin-bottom: 10px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    color: #000000 !important;
+  }
+
+  .print-details-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  .print-details-table td {
+    padding: 5px 0 !important;
+    border: none !important;
+    font-size: 10pt !important;
+    color: #000000 !important;
+    background: none !important;
+    vertical-align: top !important;
+  }
+
+  .print-details-table td:first-child {
+    width: 44% !important;
+    font-weight: 600 !important;
+  }
+
+  .print-footer-info {
+    margin-top: 30px !important;
+    font-size: 9pt !important;
+    color: #555555 !important;
+    line-height: 1.5 !important;
+  }
+
+  .print-footer-info p {
+    margin-bottom: 4px !important;
+  }
+
+  /* ─── REPEATING PAGE FOOTER ──────────────────────────────── */
+  .print-footer {
+    display: block !important;
+    position: fixed !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 20mm !important;
+    line-height: 20mm !important;
+    text-align: center !important;
+    font-size: 8pt !important;
+    font-family: 'Inter', sans-serif !important;
+    color: #333333 !important;
+    border-top: 1px solid #aaaaaa !important;
+    background: #ffffff !important;
+    z-index: 9999 !important;
+    padding: 0 10mm !important;
+  }
+
+  /* ─── PLANNER TABLE ──────────────────────────────────────── */
+  .planner-results {
+    display: block !important;
+    margin-top: 0 !important;
+  }
+
+  .planner-results > .flex {
+    display: none !important; /* hide Print/Reset buttons row */
+  }
+
+  table.planner-table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    margin-top: 10px !important;
+    font-size: 9.5pt !important;
+    table-layout: fixed !important;
+  }
+
+  table.planner-table col:nth-child(1) { width: 18% !important; }
+  table.planner-table col:nth-child(2) { width: 50% !important; }
+  table.planner-table col:nth-child(3) { width: 32% !important; }
+
+  table.planner-table th {
+    background: #eeeeee !important;
+    color: #000000 !important;
+    font-weight: 700 !important;
+    border: 1px solid #888888 !important;
+    padding: 8px 10px !important;
+    font-size: 9pt !important;
+    text-align: left !important;
+  }
+
+  table.planner-table td {
+    border: 1px solid #aaaaaa !important;
+    padding: 10px !important;
+    font-size: 9pt !important;
+    vertical-align: top !important;
+    color: #000000 !important;
+    background: #ffffff !important;
+    word-wrap: break-word !important;
+    overflow-wrap: break-word !important;
+  }
+
+  /* Even row tint */
+  table.planner-table tbody tr:nth-child(even) td {
+    background: #f9f9f9 !important;
+  }
+
+  /* Links inside table — remove colour in print */
+  table.planner-table a {
+    color: #000000 !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+  }
+
+  /* ─── WEEK ROWS ──────────────────────────────────────────── */
+  .week-row {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+  }
+
+  /* Show inline day breakdown in print */
+  .week-details-inline {
+    display: block !important;
+    margin-top: 8px !important;
+    padding-top: 6px !important;
+    border-top: 1px dashed #cccccc !important;
+  }
+
+  .day-breakdown-list {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+  }
+
+  .day-breakdown-item {
+    display: flex !important;
+    flex-direction: column !important;
+    border-bottom: 1px dotted #dddddd !important;
+    padding-bottom: 4px !important;
+    padding-top: 2px !important;
+  }
+
+  .day-name {
+    font-weight: 700 !important;
+    color: #000000 !important;
+    font-size: 8.5pt !important;
+    margin-bottom: 1px !important;
+  }
+
+  .day-breakdown-item .text-secondary {
+    color: #333333 !important;
+    font-size: 8.5pt !important;
+  }
+
+  /* ─── TYPOGRAPHY ─────────────────────────────────────────── */
+  h1, h2, h3, h4, h5, h6 {
+    color: #000000 !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+
+  p, li, td, th, span {
+    color: #000000 !important;
+  }
+
+  /* Strong tags inside table should be visible */
+  strong {
+    color: #000000 !important;
+  }
+}
+
+

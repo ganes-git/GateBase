@@ -1,0 +1,92 @@
+[
+  {
+    "id": "network_theory",
+    "name": "Network Theory",
+    "totalTopics": 21,
+    "highPriorityCount": 2,
+    "totalPyqCount": 53,
+    "totalEstimatedHours": 212,
+    "color": "#F5A623"
+  },
+  {
+    "id": "digital_circuits",
+    "name": "Digital Circuits",
+    "totalTopics": 20,
+    "highPriorityCount": 4,
+    "totalPyqCount": 49,
+    "totalEstimatedHours": 181,
+    "color": "#B57EDC"
+  },
+  {
+    "id": "signals_systems",
+    "name": "Signals and Systems",
+    "totalTopics": 17,
+    "highPriorityCount": 4,
+    "totalPyqCount": 54,
+    "totalEstimatedHours": 203,
+    "color": "#3D8EFF"
+  },
+  {
+    "id": "control_systems",
+    "name": "Control Systems",
+    "totalTopics": 11,
+    "highPriorityCount": 2,
+    "totalPyqCount": 24,
+    "totalEstimatedHours": 143,
+    "color": "#1DBFA3"
+  },
+  {
+    "id": "analog_circuits",
+    "name": "Analog Circuits",
+    "totalTopics": 11,
+    "highPriorityCount": 1,
+    "totalPyqCount": 16,
+    "totalEstimatedHours": 131,
+    "color": "#FF5C5C"
+  },
+  {
+    "id": "communications",
+    "name": "Communications",
+    "totalTopics": 15,
+    "highPriorityCount": 3,
+    "totalPyqCount": 26,
+    "totalEstimatedHours": 194,
+    "color": "#FF7F50"
+  },
+  {
+    "id": "electronic_devices",
+    "name": "Electronic Devices",
+    "totalTopics": 10,
+    "highPriorityCount": 2,
+    "totalPyqCount": 42,
+    "totalEstimatedHours": 112,
+    "color": "#7B68EE"
+  },
+  {
+    "id": "electromagnetics",
+    "name": "Electromagnetics",
+    "totalTopics": 17,
+    "highPriorityCount": 3,
+    "totalPyqCount": 23,
+    "totalEstimatedHours": 198,
+    "color": "#40E0D0"
+  },
+  {
+    "id": "engineering_mathematics",
+    "name": "Engineering Mathematics",
+    "totalTopics": 7,
+    "highPriorityCount": 1,
+    "totalPyqCount": 151,
+    "totalEstimatedHours": 119,
+    "color": "#FF69B4"
+  },
+  {
+    "id": "general_aptitude",
+    "name": "General Aptitude",
+    "totalTopics": 11,
+    "highPriorityCount": 4,
+    "totalPyqCount": 80,
+    "totalEstimatedHours": 126,
+    "color": "#98FB98"
+  }
+]
